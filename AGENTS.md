@@ -1,3 +1,3 @@
 # ssl-checker
 
-SSL certificate checker CLI. Check expiry, issuer, and configuration for any domain.
+SSL certificate expiry and config checker
