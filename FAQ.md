@@ -1,7 +1,10 @@
 # FAQ
 
 ## What is ssl-checker?
-SSL certificate expiry and config checker
+Ssl Checker
 
 ## Dependencies?
 Python stdlib only.
+
+## Author
+Jose Zuma
